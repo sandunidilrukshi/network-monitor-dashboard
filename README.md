@@ -20,17 +20,4 @@ A simple real-time network monitoring system that checks device availability and
 - Backend: Node.js + Express
 - Networking: ICMP Ping
 
----
 
-## 📸 Screenshot
-
-(Add your project screenshot here)
-
----
-
-## ⚙️ Installation & Setup
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/YOUR_USERNAME/network-monitor-dashboard.git
-cd network-monitor-dashboard
